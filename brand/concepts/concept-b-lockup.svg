@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256" role="img" aria-labelledby="title">
+  <title id="title">Huurbaken — Concept B Horizontal Lockup (Exploration)</title>
+  <g id="symbol" fill="#111111">
+    <path fill-rule="evenodd" d="M 128 24 L 224 120 V 232 H 174 L 144 120 H 112 L 82 232 H 32 V 120 Z M 128 58 A 20 20 0 1 0 128 98 A 20 20 0 1 0 128 58 Z"/>
+  </g>
+  <text x="268" y="168" fill="#111111" font-family="Noto Sans, Liberation Sans, sans-serif" font-size="112" font-weight="700" letter-spacing="-2.5">Huurbaken</text>
+</svg>

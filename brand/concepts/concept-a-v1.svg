@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Huurbaken — Concept A: Pillar and Beam H</title>
+  <g id="symbol" fill="#111111">
+    <path d="M 32 28 H 80 V 132 L 128 84 L 176 132 V 28 H 224 V 228 H 176 V 180 L 128 132 L 80 180 V 228 H 32 Z"/>
+    <circle cx="128" cy="43" r="17"/>
+  </g>
+</svg>
