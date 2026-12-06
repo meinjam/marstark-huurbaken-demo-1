@@ -21,7 +21,7 @@ export function StickyMobileCta() {
         >
           <Link
             href='/contact'
-            className='group focus-ring-light flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[10px] bg-amber px-5 py-2.5 text-base font-semibold text-ink transition-colors duration-200 hover:bg-amber-hover'
+            className='btn-beam group focus-ring-light flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[10px] bg-amber px-5 py-2.5 text-base font-semibold text-ink hover:bg-amber-hover'
           >
             <span>{t('cta')}</span>
             <ArrowRight

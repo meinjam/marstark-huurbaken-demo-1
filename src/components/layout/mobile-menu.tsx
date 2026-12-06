@@ -122,7 +122,7 @@ export function MobileMenu({ items }: { items: NavItem[] }) {
               <Link
                 href='/contact'
                 onClick={() => setOpen(false)}
-                className='focus-ring-teal inline-flex min-h-[52px] items-center justify-center rounded-[10px] bg-amber px-6 py-3 text-base font-semibold text-ink transition-colors duration-200 hover:bg-amber-hover'
+                className='btn-beam focus-ring-teal inline-flex min-h-[52px] items-center justify-center rounded-[10px] bg-amber px-6 py-3 text-base font-semibold text-ink hover:bg-amber-hover'
               >
                 {t('cta')}
               </Link>

@@ -240,9 +240,9 @@ export function LeadForm({
               website: '',
             });
           }}
-          className='focus-ring-light mt-8 inline-flex min-h-[48px] items-center gap-2 rounded-[10px] border border-teal px-5 py-2.5 text-sm font-semibold text-teal transition-colors hover:bg-teal/5'
+          className='btn-beam btn-beam-teal group focus-ring-light mt-8 inline-flex min-h-[48px] items-center gap-2 rounded-[10px] border border-teal px-5 py-2.5 text-sm font-semibold text-teal hover:bg-teal/5'
         >
-          <RotateCcw className='h-4 w-4' aria-hidden='true' />
+          <RotateCcw className='h-4 w-4 transition-transform duration-300 group-hover:-rotate-45' aria-hidden='true' />
           <span>{t('newRequestButton')}</span>
         </button>
       </div>
@@ -599,7 +599,7 @@ export function LeadForm({
             <p className='mt-1 text-sm text-ink-muted'>{t('serverErrorBody')}</p>
             <button
               type='submit'
-              className='focus-ring-light mt-3 inline-flex min-h-[44px] items-center rounded-[10px] border border-teal px-4 py-2 text-sm font-semibold text-teal'
+              className='btn-beam btn-beam-teal focus-ring-light mt-3 inline-flex min-h-[44px] items-center rounded-[10px] border border-teal px-4 py-2 text-sm font-semibold text-teal hover:bg-teal/5'
             >
               {t('retryButton')}
             </button>
@@ -611,9 +611,12 @@ export function LeadForm({
             <button
               type='button'
               onClick={handleBack}
-              className='focus-ring-light inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] border border-teal px-5 py-3 text-base font-semibold text-teal transition-colors hover:bg-teal/5'
+              className='btn-beam btn-beam-teal group focus-ring-light inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] border border-teal px-5 py-3 text-base font-semibold text-teal hover:bg-teal/5'
             >
-              <ArrowLeft className='h-4 w-4' aria-hidden='true' />
+              <ArrowLeft
+                className='h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1'
+                aria-hidden='true'
+              />
               <span>{t('backButton')}</span>
             </button>
           ) : (
@@ -624,7 +627,7 @@ export function LeadForm({
             <button
               type='button'
               onClick={handleNext}
-              className='group focus-ring-light inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] bg-amber px-6 py-3 text-base font-semibold text-ink transition-colors hover:bg-amber-hover'
+              className='btn-beam group focus-ring-light inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] bg-amber px-6 py-3 text-base font-semibold text-ink hover:bg-amber-hover'
             >
               <span>{t('nextButton')}</span>
               <ArrowRight
@@ -636,7 +639,7 @@ export function LeadForm({
             <button
               type='submit'
               disabled={isSubmitting}
-              className='group focus-ring-light inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] bg-amber px-6 py-3 text-base font-semibold text-ink transition-colors hover:bg-amber-hover disabled:opacity-65'
+              className='btn-beam group focus-ring-light inline-flex min-h-[52px] items-center justify-center gap-2 rounded-[10px] bg-amber px-6 py-3 text-base font-semibold text-ink hover:bg-amber-hover disabled:opacity-65'
             >
               {isSubmitting ? (
                 <>

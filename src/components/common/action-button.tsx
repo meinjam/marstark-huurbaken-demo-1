@@ -20,13 +20,13 @@ export function ActionLink({
       ? 'bg-amber text-ink hover:bg-amber-hover focus-ring-light'
       : variant === 'secondary-teal'
         ? 'border border-white/60 text-white hover:border-white hover:bg-white/10 focus-ring-teal'
-        : 'border border-teal text-teal hover:bg-teal/5 focus-ring-light';
+        : 'btn-beam-teal border border-teal text-teal hover:bg-teal/5 focus-ring-light';
 
   return (
     <Link
       href={href}
       className={cn(
-        'group inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-[10px] px-6 py-3 text-base font-semibold transition-colors duration-200',
+        'btn-beam group inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-[10px] px-6 py-3 text-base font-semibold',
         styles,
         className
       )}
@@ -52,7 +52,7 @@ export function UnderlinedLink({
     <Link
       href={href}
       className={cn(
-        'inline-flex min-h-[44px] items-center gap-1.5 font-semibold underline decoration-amber decoration-2 underline-offset-4 transition-opacity hover:opacity-80',
+        'inline-flex min-h-[44px] items-center gap-1.5 font-semibold underline decoration-amber decoration-2 underline-offset-4 transition-[opacity,text-underline-offset] duration-200 hover:underline-offset-[6px] hover:opacity-85',
         onTeal ? 'focus-ring-teal text-white' : 'focus-ring-light text-teal',
         className
       )}

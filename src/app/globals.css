@@ -1,5 +1,4 @@
 @import 'tailwindcss';
-@import 'tw-animate-css';
 
 :root {
   --teal: #133c3b;
@@ -139,6 +138,47 @@
   outline-offset: 2px;
 }
 
+/* Monolith & Beam button micro-interaction: diagonal beam sweep + tactile press */
+.btn-beam {
+  --beam-color: rgba(255, 255, 255, 0.22);
+  position: relative;
+  overflow: hidden;
+  transition:
+    background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-beam-teal {
+  --beam-color: rgba(19, 60, 59, 0.08);
+}
+
+.btn-beam > * {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-beam::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: var(--beam-color);
+  clip-path: polygon(22% 0%, 100% 0%, 78% 100%, 0% 100%);
+  transform: translateX(-140%);
+  pointer-events: none;
+}
+
+.btn-beam:hover:not(:disabled)::before {
+  transform: translateX(300%);
+  transition: transform 560ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-beam:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
 @keyframes loader-beam-fill {
   from {
     transform: scaleX(0);
@@ -155,6 +195,14 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .btn-beam::before {
+    display: none;
+  }
+
+  .btn-beam:active:not(:disabled) {
+    transform: none;
   }
 
   .animate-loader-beam {

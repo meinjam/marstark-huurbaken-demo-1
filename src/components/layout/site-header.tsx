@@ -47,7 +47,7 @@ export async function SiteHeader() {
           <LanguageSwitcher />
           <Link
             href='/contact'
-            className='group focus-ring-light inline-flex min-h-[46px] items-center gap-2 rounded-[10px] bg-amber px-4 py-2 text-sm font-semibold whitespace-nowrap text-ink transition-colors hover:bg-amber-hover xl:min-h-[48px] xl:px-5 xl:py-2.5 xl:text-[15px]'
+            className='btn-beam group focus-ring-light inline-flex min-h-[46px] items-center gap-2 rounded-[10px] bg-amber px-4 py-2 text-sm font-semibold whitespace-nowrap text-ink hover:bg-amber-hover xl:min-h-[48px] xl:px-5 xl:py-2.5 xl:text-[15px]'
           >
             <span>{t('cta')}</span>
             <ArrowRight

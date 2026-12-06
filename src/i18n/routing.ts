@@ -4,6 +4,7 @@ export const routing = defineRouting({
   locales: ['nl', 'en'],
   defaultLocale: 'nl',
   localePrefix: 'always',
+  localeDetection: false,
   pathnames: {
     '/': '/',
     '/how-it-works': {

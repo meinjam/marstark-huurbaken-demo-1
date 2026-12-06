@@ -100,7 +100,7 @@ export function HeroTeaser() {
           <div className='sm:col-span-4 sm:pt-[22px]'>
             <button
               type='submit'
-              className='group focus-ring-light inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-[10px] bg-amber px-4 py-3 text-[15px] font-semibold whitespace-nowrap text-ink transition-colors hover:bg-amber-hover xl:px-5 xl:text-base'
+              className='btn-beam group focus-ring-light inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-[10px] bg-amber px-4 py-3 text-[15px] font-semibold whitespace-nowrap text-ink hover:bg-amber-hover xl:px-5 xl:text-base'
             >
               <span>{t('teaserButton')}</span>
               <ArrowRight
