@@ -1,28 +1,13 @@
 'use client';
 
-import { motion } from 'motion/react';
+import { motion, useReducedMotion } from 'motion/react';
 import { useTranslations } from 'next-intl';
 import { cn } from '@/lib/utils';
-
-const STEP_CLIPS: Record<1 | 2 | 3, { width: string; clipPath: string }> = {
-  1: {
-    width: '33.333%',
-    clipPath: 'polygon(0% 38%, 100% 24%, 100% 76%, 0% 62%)',
-  },
-  2: {
-    width: '66.666%',
-    clipPath: 'polygon(0% 38%, 100% 12%, 100% 88%, 0% 62%)',
-  },
-  3: {
-    width: '100%',
-    clipPath: 'polygon(0% 38%, 100% 0%, 100% 100%, 0% 62%)',
-  },
-};
 
 export function BeamProgress({ step }: { step: 1 | 2 | 3 }) {
   const t = useTranslations('LeadForm');
   const labels = t.raw('stepLabels') as [string, string, string];
-  const currentShape = STEP_CLIPS[step];
+  const prefersReducedMotion = useReducedMotion();
 
   return (
     <div className='mb-8'>
@@ -35,16 +20,15 @@ export function BeamProgress({ step }: { step: 1 | 2 | 3 }) {
       {/* Beam track with amber lens origin dot */}
       <div className='relative mt-3 flex items-center pl-4' aria-hidden='true'>
         <span className='absolute top-1/2 left-0 z-10 h-3.5 w-3.5 -translate-y-1/2 rounded-full bg-amber' />
-        <div className='relative h-7 w-full overflow-hidden bg-white'>
-          <div
-            className='absolute inset-0 bg-teal/10'
-            style={{ clipPath: 'polygon(0% 38%, 100% 0%, 100% 100%, 0% 62%)' }}
-          />
+        <div
+          className='relative h-7 w-full overflow-hidden bg-hairline'
+          style={{ clipPath: 'polygon(0% 38%, 100% 0%, 100% 100%, 0% 62%)' }}
+        >
           <motion.div
             initial={false}
-            animate={{ width: currentShape.width, clipPath: currentShape.clipPath }}
-            transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
-            className='h-full bg-teal'
+            animate={{ scaleX: step / 3 }}
+            transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
+            className='h-full w-full origin-left bg-teal'
           />
         </div>
       </div>

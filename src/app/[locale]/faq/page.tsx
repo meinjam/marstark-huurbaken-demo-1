@@ -40,8 +40,10 @@ export default async function FaqPage() {
       <section className='bg-stone py-12 sm:py-16'>
         <div className='mx-auto max-w-4xl space-y-12 px-5 sm:px-8'>
           {groups.map((group, idx) => (
-            <div key={group.title} className='rounded-xl bg-white px-6 py-6 sm:px-8'>
-              <h2 className='mb-4 font-heading text-xl font-bold text-teal'>{group.title}</h2>
+            <div key={group.title} className='rounded-xl bg-white px-6 pt-7 pb-3 sm:px-8 sm:pt-8 sm:pb-4'>
+              <h2 className='mb-1 border-b border-hairline pb-6 font-heading text-2xl font-bold text-teal sm:text-3xl'>
+                {group.title}
+              </h2>
               <FaqAccordion items={group.items} idPrefix={`faq-group-${idx}`} />
             </div>
           ))}

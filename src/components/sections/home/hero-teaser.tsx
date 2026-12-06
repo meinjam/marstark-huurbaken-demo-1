@@ -1,51 +1,50 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { zodResolver } from '@hookform/resolvers/zod';
 import { ArrowRight } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { useForm } from 'react-hook-form';
 import { useRouter } from '@/i18n/navigation';
-import { POSTCODE_REGEX } from '@/lib/lead-schema';
+import { heroTeaserSchema, type HeroTeaserInput } from '@/lib/lead-schema';
 
 export function HeroTeaser() {
   const t = useTranslations('Home');
   const tErrors = useTranslations('LeadForm.errors');
   const router = useRouter();
-  const [postcode, setPostcode] = useState('');
-  const [email, setEmail] = useState('');
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const cleanPostcode = postcode.trim();
-    const cleanEmail = email.trim();
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+  } = useForm<HeroTeaserInput>({
+    resolver: zodResolver(heroTeaserSchema),
+    defaultValues: {
+      postcode: '',
+      email: '',
+    },
+  });
 
-    if (cleanPostcode && !POSTCODE_REGEX.test(cleanPostcode)) {
-      setErrorMsg(tErrors('postcode'));
-      return;
-    }
-
-    if (cleanEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail)) {
-      setErrorMsg(tErrors('email'));
-      return;
-    }
-
-    setErrorMsg(null);
+  function onSubmit(data: HeroTeaserInput) {
     const params = new URLSearchParams();
-    if (cleanPostcode) params.set('postcode', cleanPostcode);
-    if (cleanEmail) params.set('email', cleanEmail);
+    if (data.postcode) params.set('postcode', data.postcode);
+    if (data.email) params.set('email', data.email);
     const query = params.toString();
     router.push((query ? `/contact?${query}` : '/contact') as '/contact');
   }
 
   return (
     <div className='rounded-xl border border-hairline bg-stone p-5 text-ink sm:p-6'>
-      <div className='flex flex-col gap-4 xl:flex-row xl:items-end xl:gap-6'>
-        <div className='xl:w-52 xl:shrink-0'>
+      <div className='flex flex-col gap-4 xl:flex-row xl:items-start xl:gap-6'>
+        <div className='xl:w-52 xl:shrink-0 xl:pt-2'>
           <p className='font-heading text-base font-bold text-teal'>{t('teaserHeading')}</p>
           <p className='mt-1 text-xs leading-snug text-ink-muted'>{t('teaserNote')}</p>
         </div>
 
-        <form onSubmit={handleSubmit} noValidate className='grid flex-1 grid-cols-1 gap-3 sm:grid-cols-12 sm:items-end'>
+        <form
+          onSubmit={handleSubmit(onSubmit)}
+          noValidate
+          className='grid flex-1 grid-cols-1 gap-3 sm:grid-cols-12 sm:items-start'
+        >
           <div className='sm:col-span-4'>
             <label
               htmlFor='hero-postcode'
@@ -55,17 +54,20 @@ export function HeroTeaser() {
             </label>
             <input
               id='hero-postcode'
-              name='postcode'
               type='text'
+              required
               autoComplete='postal-code'
-              value={postcode}
-              onChange={(e) => {
-                setPostcode(e.target.value);
-                if (errorMsg) setErrorMsg(null);
-              }}
+              aria-invalid={Boolean(errors.postcode)}
+              aria-describedby={errors.postcode ? 'hero-postcode-error' : undefined}
               placeholder={t('teaserPostcodePlaceholder')}
+              {...register('postcode')}
               className='focus-ring-light min-h-[48px] w-full rounded-[10px] border border-hairline bg-white px-3.5 text-base text-ink placeholder:text-ink-muted'
             />
+            {errors.postcode && (
+              <p id='hero-postcode-error' role='alert' className='mt-1.5 text-xs font-medium text-danger'>
+                {tErrors('postcode')}
+              </p>
+            )}
           </div>
 
           <div className='sm:col-span-4'>
@@ -77,20 +79,23 @@ export function HeroTeaser() {
             </label>
             <input
               id='hero-email'
-              name='email'
               type='email'
+              required
               autoComplete='email'
-              value={email}
-              onChange={(e) => {
-                setEmail(e.target.value);
-                if (errorMsg) setErrorMsg(null);
-              }}
+              aria-invalid={Boolean(errors.email)}
+              aria-describedby={errors.email ? 'hero-email-error' : undefined}
               placeholder={t('teaserEmailPlaceholder')}
+              {...register('email')}
               className='focus-ring-light min-h-[48px] w-full rounded-[10px] border border-hairline bg-white px-3.5 text-base text-ink placeholder:text-ink-muted'
             />
+            {errors.email && (
+              <p id='hero-email-error' role='alert' className='mt-1.5 text-xs font-medium text-danger'>
+                {tErrors('email')}
+              </p>
+            )}
           </div>
 
-          <div className='sm:col-span-4'>
+          <div className='sm:col-span-4 sm:pt-[22px]'>
             <button
               type='submit'
               className='group focus-ring-light inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-[10px] bg-amber px-4 py-3 text-[15px] font-semibold whitespace-nowrap text-ink transition-colors hover:bg-amber-hover xl:px-5 xl:text-base'
@@ -104,11 +109,6 @@ export function HeroTeaser() {
           </div>
         </form>
       </div>
-      {errorMsg && (
-        <p role='alert' className='mt-3 text-sm font-medium text-danger'>
-          {errorMsg}
-        </p>
-      )}
     </div>
   );
 }

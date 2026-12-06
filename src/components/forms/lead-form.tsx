@@ -50,6 +50,7 @@ export function LeadForm({
     register,
     handleSubmit,
     trigger,
+    setError,
     setFocus,
     reset,
     formState: { errors, isSubmitting },
@@ -131,9 +132,33 @@ export function LeadForm({
 
       const payload = (await response.json()) as {
         ok?: boolean;
+        error?: string;
+        issues?: Record<string, string[] | undefined>;
         referenceId?: string;
         mode?: 'supabase' | 'demo';
       };
+
+      if (response.status === 400 && payload.error === 'validation_failed' && payload.issues) {
+        let firstField: keyof LeadFormInput | null = null;
+        for (const [key, messages] of Object.entries(payload.issues)) {
+          if (messages && messages.length > 0) {
+            const fieldKey = key as keyof LeadFormInput;
+            setError(fieldKey, { type: 'server', message: messages[0] ?? key });
+            if (!firstField) firstField = fieldKey;
+          }
+        }
+        if (firstField) {
+          for (const stepNum of [1, 2, 3] as const) {
+            if (STEP_FIELDS[stepNum].includes(firstField)) {
+              setStep(stepNum);
+              const focusTarget = firstField;
+              setTimeout(() => setFocus(focusTarget), 40);
+              break;
+            }
+          }
+        }
+        return;
+      }
 
       if (!response.ok || !payload.ok || !payload.referenceId) {
         setServerError(true);
@@ -255,9 +280,7 @@ export function LeadForm({
                         key={typeKey}
                         className={cn(
                           'flex cursor-pointer items-center gap-3.5 rounded-[10px] border bg-white p-4 transition-all duration-200 focus-within:ring-2 focus-within:ring-amber',
-                          checked
-                            ? 'border-teal ring-1 ring-teal'
-                            : 'border-hairline hover:border-teal/50'
+                          checked ? 'border-teal ring-1 ring-teal' : 'border-hairline hover:border-teal/50'
                         )}
                       >
                         <input type='radio' value={typeKey} {...register('propertyType')} className='sr-only' />

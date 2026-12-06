@@ -12,7 +12,7 @@ export function FaqAccordion({ items, idPrefix = 'faq' }: { items: FaqItem[]; id
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <div className='divide-y divide-hairline border-y border-hairline'>
+    <div className='divide-y divide-hairline'>
       {items.map((item, idx) => {
         const isOpen = openIndex === idx;
         const panelId = `${idPrefix}-panel-${idx}`;
@@ -26,7 +26,7 @@ export function FaqAccordion({ items, idPrefix = 'faq' }: { items: FaqItem[]; id
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpenIndex(isOpen ? null : idx)}
-                className='group focus-ring-light flex min-h-[60px] w-full items-center justify-between gap-4 py-5 text-left font-heading text-lg font-bold text-ink transition-colors duration-200 hover:text-teal'
+                className='group focus-ring-light flex min-h-[60px] w-full items-center justify-between gap-4 py-5 text-left font-heading text-base font-semibold text-ink transition-colors duration-200 hover:text-teal sm:text-lg'
               >
                 <span>{item.q}</span>
                 <span

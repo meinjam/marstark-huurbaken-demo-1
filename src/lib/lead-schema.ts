@@ -51,3 +51,13 @@ export const leadFormSchema = z.object({
 });
 
 export type LeadFormInput = z.infer<typeof leadFormSchema>;
+
+export const heroTeaserSchema = z.object({
+  postcode: z
+    .string()
+    .trim()
+    .refine((val) => POSTCODE_REGEX.test(val), { message: 'postcode' }),
+  email: z.string().trim().email('email').max(120, 'email'),
+});
+
+export type HeroTeaserInput = z.infer<typeof heroTeaserSchema>;
