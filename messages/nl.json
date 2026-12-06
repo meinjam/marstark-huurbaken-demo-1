@@ -380,6 +380,8 @@
     "nextButton": "Volgende stap",
     "submitButton": "Waardering aanvragen",
     "submitting": "Bezig met verzenden...",
+    "summaryUnits": "{count} eenheden",
+    "summaryEdit": "Wijzigen",
     "errorSummary": "Controleer de gemarkeerde velden hieronder.",
     "serverErrorTitle": "Verzenden is tijdelijk mislukt",
     "serverErrorBody": "Probeer het nogmaals of stuur een bericht naar aankoop@huurbaken.example (demoadres).",

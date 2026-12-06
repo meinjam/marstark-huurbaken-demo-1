@@ -380,6 +380,8 @@
     "nextButton": "Next step",
     "submitButton": "Request valuation",
     "submitting": "Sending details...",
+    "summaryUnits": "{count} units",
+    "summaryEdit": "Edit",
     "errorSummary": "Please check the highlighted fields below.",
     "serverErrorTitle": "Could not send your request right now",
     "serverErrorBody": "Please try again or write to aankoop@huurbaken.example (demo address).",

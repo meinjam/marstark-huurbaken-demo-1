@@ -39,6 +39,7 @@
     font-family: var(--font-sans);
     font-size: 17px;
     line-height: 1.6;
+    scrollbar-color: rgba(19, 60, 59, 0.35) var(--stone);
     -webkit-font-smoothing: antialiased;
   }
 
@@ -49,6 +50,22 @@
     overflow-x: hidden;
   }
 
+  ::selection {
+    background-color: var(--teal);
+    color: var(--white);
+  }
+
+  input,
+  textarea {
+    caret-color: var(--amber);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--ink-muted);
+    opacity: 1;
+  }
+
   h1,
   h2,
   h3,
@@ -56,6 +73,13 @@
     font-family: var(--font-heading);
     letter-spacing: -0.02em;
     line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
   }
 }
 
@@ -102,4 +126,10 @@
 .focus-ring-teal:focus-visible {
   outline: 3px solid var(--white);
   outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

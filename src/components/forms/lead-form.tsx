@@ -78,6 +78,10 @@ export function LeadForm({
   const selectedType = useWatch({ control, name: 'propertyType' });
   const selectedRented = useWatch({ control, name: 'rented' });
   const selectedTime = useWatch({ control, name: 'preferredTime' });
+  const watchedUnits = useWatch({ control, name: 'units' });
+  const watchedStreet = useWatch({ control, name: 'street' });
+  const watchedPostcode = useWatch({ control, name: 'postcode' });
+  const watchedCity = useWatch({ control, name: 'city' });
 
   function getErrorMessage(field: keyof LeadFormInput): string | undefined {
     const err = errors[field];
@@ -250,8 +254,10 @@ export function LeadForm({
                       <label
                         key={typeKey}
                         className={cn(
-                          'flex cursor-pointer items-center gap-3.5 rounded-[10px] border bg-white p-4 transition-colors focus-within:ring-2 focus-within:ring-amber',
-                          checked ? 'border-2 border-teal' : 'border-hairline hover:border-teal/50'
+                          'flex cursor-pointer items-center gap-3.5 rounded-[10px] border bg-white p-4 transition-all duration-200 focus-within:ring-2 focus-within:ring-amber',
+                          checked
+                            ? 'border-teal ring-1 ring-teal'
+                            : 'border-hairline hover:border-teal/50'
                         )}
                       >
                         <input type='radio' value={typeKey} {...register('propertyType')} className='sr-only' />
@@ -298,8 +304,10 @@ export function LeadForm({
                       <label
                         key={statusKey}
                         className={cn(
-                          'flex min-h-[48px] cursor-pointer items-center justify-center rounded-[10px] border bg-white px-3.5 py-2.5 text-center text-sm font-semibold transition-colors focus-within:ring-2 focus-within:ring-amber',
-                          checked ? 'border-2 border-teal text-teal' : 'border-hairline text-ink hover:border-teal/50'
+                          'flex min-h-[48px] cursor-pointer items-center justify-center rounded-[10px] border bg-white px-3.5 py-2.5 text-center text-sm font-semibold transition-all duration-200 focus-within:ring-2 focus-within:ring-amber',
+                          checked
+                            ? 'border-teal text-teal ring-1 ring-teal'
+                            : 'border-hairline text-ink hover:border-teal/50'
                         )}
                       >
                         <input type='radio' value={statusKey} {...register('rented')} className='sr-only' />
@@ -410,6 +418,21 @@ export function LeadForm({
               transition={{ duration: 0.18 }}
               className='space-y-5'
             >
+              <div className='flex flex-wrap items-center justify-between gap-2 rounded-[10px] border border-hairline bg-white px-4 py-3 text-sm'>
+                <p className='font-medium text-ink'>
+                  {t(`propertyTypes.${selectedType}`)} ·{' '}
+                  <span className='tabular-nums'>{t('summaryUnits', { count: watchedUnits || '1' })}</span> ·{' '}
+                  {watchedStreet}, {watchedPostcode} {watchedCity}
+                </p>
+                <button
+                  type='button'
+                  onClick={() => setStep(1)}
+                  className='focus-ring-light font-semibold text-teal underline decoration-amber decoration-2 underline-offset-4'
+                >
+                  {t('summaryEdit')}
+                </button>
+              </div>
+
               <div>
                 <label htmlFor='hb-name' className='mb-1.5 block text-sm font-semibold text-ink'>
                   {t('nameLabel')}
@@ -484,8 +507,10 @@ export function LeadForm({
                       <label
                         key={timeKey}
                         className={cn(
-                          'flex min-h-[48px] cursor-pointer items-center justify-center rounded-[10px] border bg-white px-3 py-2.5 text-center text-sm font-semibold transition-colors focus-within:ring-2 focus-within:ring-amber',
-                          checked ? 'border-2 border-teal text-teal' : 'border-hairline text-ink hover:border-teal/50'
+                          'flex min-h-[48px] cursor-pointer items-center justify-center rounded-[10px] border bg-white px-3 py-2.5 text-center text-sm font-semibold transition-all duration-200 focus-within:ring-2 focus-within:ring-amber',
+                          checked
+                            ? 'border-teal text-teal ring-1 ring-teal'
+                            : 'border-hairline text-ink hover:border-teal/50'
                         )}
                       >
                         <input type='radio' value={timeKey} {...register('preferredTime')} className='sr-only' />
@@ -517,11 +542,11 @@ export function LeadForm({
                       aria-invalid={Boolean(errors.consent)}
                       aria-describedby={errors.consent ? 'hb-consent-error' : undefined}
                       {...register('consent')}
-                      className='peer focus-ring-light h-5 w-5 appearance-none rounded border border-teal bg-white checked:border-teal checked:bg-teal'
+                      className='peer focus-ring-light h-5 w-5 appearance-none rounded border border-teal bg-white transition-colors duration-150 checked:border-teal checked:bg-teal'
                     />
                     <Check
                       aria-hidden='true'
-                      className='pointer-events-none absolute h-3.5 w-3.5 text-white opacity-0 peer-checked:opacity-100'
+                      className='pointer-events-none absolute h-3.5 w-3.5 scale-75 text-white opacity-0 transition-all duration-150 peer-checked:scale-100 peer-checked:opacity-100'
                     />
                   </span>
                   <span className='text-sm leading-relaxed text-ink'>

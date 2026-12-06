@@ -23,10 +23,7 @@ export async function WhatWeBuySection() {
         <div className='grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14'>
           <div className='lg:col-span-7'>
             <FadeUp>
-              <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{t('buyEyebrow')}</p>
-              <h2 className='mt-3 font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>
-                {t('buyTitle')}
-              </h2>
+              <h2 className='font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>{t('buyTitle')}</h2>
               <p className='mt-4 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg'>{t('buySubtitle')}</p>
             </FadeUp>
 

@@ -29,8 +29,7 @@ export default async function ContactPage() {
       <div className='mx-auto max-w-7xl px-5 sm:px-8'>
         <div className='grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14'>
           <div className='lg:col-span-5'>
-            <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{t('eyebrow')}</p>
-            <h1 className='mt-3 font-heading text-[clamp(2.25rem,4vw,3.5rem)] font-bold text-ink'>{t('title')}</h1>
+            <h1 className='font-heading text-[clamp(2.25rem,4vw,3.5rem)] font-bold text-ink'>{t('title')}</h1>
             <p className='mt-4 text-lg leading-relaxed text-ink-muted'>{t('subtitle')}</p>
 
             <div className='clip-gable-top mt-8 aspect-[4/3] overflow-hidden bg-stone'>

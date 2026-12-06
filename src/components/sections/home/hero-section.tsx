@@ -13,12 +13,8 @@ export async function HeroSection() {
         <div className='clip-gable-hero bg-teal px-5 pt-14 pb-6 text-white sm:px-10 sm:pt-16 sm:pb-8 lg:px-14 lg:pt-16 lg:pb-10'>
           <div className='grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12'>
             <div className='lg:col-span-6'>
-              <HeroHeadlineReveal delay={0.04}>
-                <p className='text-xs font-semibold tracking-[0.06em] text-white/75 uppercase'>{t('heroEyebrow')}</p>
-              </HeroHeadlineReveal>
-
-              <HeroHeadlineReveal delay={0.1}>
-                <h1 className='mt-3 font-heading text-[clamp(2.2rem,4vw,3.85rem)] leading-[1.06] font-bold tracking-[-0.02em] text-white'>
+              <HeroHeadlineReveal delay={0.06}>
+                <h1 className='font-heading text-[clamp(2.2rem,4vw,3.85rem)] leading-[1.06] font-bold tracking-[-0.02em] text-white'>
                   {t('heroTitle')}
                 </h1>
               </HeroHeadlineReveal>

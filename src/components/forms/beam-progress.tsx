@@ -43,7 +43,7 @@ export function BeamProgress({ step }: { step: 1 | 2 | 3 }) {
           <motion.div
             initial={false}
             animate={{ width: currentShape.width, clipPath: currentShape.clipPath }}
-            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
             className='h-full bg-teal'
           />
         </div>
@@ -65,7 +65,7 @@ export function BeamProgress({ step }: { step: 1 | 2 | 3 }) {
             >
               <span
                 className={cn(
-                  'inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] tabular-nums',
+                  'inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] tabular-nums transition-colors duration-200',
                   isCurrent
                     ? 'bg-amber text-ink'
                     : isCompleted

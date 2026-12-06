@@ -80,4 +80,4 @@ Loaded self-hosted via `next/font/google`:
 - `src/components/sections/home/hero-section.tsx` (teal gabled monolith + beam-masked residential photo + amber lens + docked postcode/email teaser)
 - `src/components/sections/home/skyline-process.tsx` (4 rising monolith steps with custom geometric gable illustrations)
 - `src/components/forms/lead-form.tsx` (reusable 3-step RHF + Zod wizard with beam progress bar, honeypot, tolerant NL/DE postcode+phone validation, in-memory draft, designed loading/error/success states)
-- `src/components/common/monolith-card.tsx`, `beam-divider.tsx`, `faq-accordion.tsx`
+- `src/components/common/action-button.tsx`, `src/components/common/gable-illustrations.tsx`, `src/components/common/faq-accordion.tsx`, `src/components/common/brand-logo.tsx`, `src/components/common/motion-primitives.tsx`

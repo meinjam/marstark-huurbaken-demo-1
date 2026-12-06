@@ -20,8 +20,7 @@ export async function HomeFaqSection() {
         <div className='grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14'>
           <div className='lg:col-span-4'>
             <FadeUp>
-              <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{tHome('faqEyebrow')}</p>
-              <h2 className='mt-3 font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>
+              <h2 className='font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>
                 {tHome('faqTitle')}
               </h2>
               <div className='mt-6'>

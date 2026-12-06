@@ -22,10 +22,7 @@ export async function SkylineProcess() {
     <section className='bg-stone py-16 sm:py-24'>
       <div className='mx-auto max-w-7xl px-5 sm:px-8'>
         <div className='max-w-2xl'>
-          <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{t('processEyebrow')}</p>
-          <h2 className='mt-3 font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>
-            {t('processTitle')}
-          </h2>
+          <h2 className='font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>{t('processTitle')}</h2>
           <p className='mt-4 text-base leading-relaxed text-ink-muted sm:text-lg'>{t('processSubtitle')}</p>
         </div>
 

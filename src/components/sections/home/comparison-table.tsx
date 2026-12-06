@@ -17,8 +17,7 @@ export async function ComparisonTable() {
       <div className='mx-auto max-w-7xl px-5 sm:px-8'>
         <FadeUp>
           <div className='max-w-2xl'>
-            <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{t('comparisonEyebrow')}</p>
-            <h2 className='mt-3 font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>
+            <h2 className='font-heading text-[clamp(1.875rem,3vw,2.75rem)] font-bold text-ink'>
               {t('comparisonTitle')}
             </h2>
             <p className='mt-4 text-base leading-relaxed text-ink-muted sm:text-lg'>{t('comparisonSubtitle')}</p>

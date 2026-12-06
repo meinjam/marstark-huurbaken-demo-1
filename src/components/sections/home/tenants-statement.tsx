@@ -13,8 +13,7 @@ export async function TenantsStatement() {
         <div className='grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14'>
           <div className='lg:col-span-7'>
             <FadeUp>
-              <p className='text-xs font-semibold tracking-[0.06em] text-white/75 uppercase'>{t('tenantsEyebrow')}</p>
-              <h2 className='mt-3 font-heading text-[clamp(2rem,3.6vw,3.25rem)] leading-[1.06] font-bold text-white'>
+              <h2 className='font-heading text-[clamp(2rem,3.6vw,3.25rem)] leading-[1.06] font-bold text-white'>
                 {t('tenantsTitle')}
               </h2>
               <p className='mt-5 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg'>{t('tenantsBody')}</p>

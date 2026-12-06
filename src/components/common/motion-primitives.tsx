@@ -42,9 +42,9 @@ export function HeroHeadlineReveal({
 }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 12 }}
+      initial={{ opacity: 1, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.46, delay, ease: EASE_OUT }}
+      transition={{ duration: 0.36, delay, ease: EASE_OUT }}
       className={className}
     >
       {children}

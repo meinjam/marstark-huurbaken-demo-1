@@ -39,8 +39,7 @@ export default async function HowItWorksPage() {
         <div className='mx-auto max-w-7xl px-5 sm:px-8'>
           <div className='grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14'>
             <div className='lg:col-span-7'>
-              <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{t('eyebrow')}</p>
-              <h1 className='mt-3 font-heading text-[clamp(2.25rem,4vw,3.75rem)] font-bold text-ink'>{t('title')}</h1>
+              <h1 className='font-heading text-[clamp(2.25rem,4vw,3.75rem)] font-bold text-ink'>{t('title')}</h1>
               <p className='mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted'>{t('subtitle')}</p>
             </div>
 
@@ -61,27 +60,27 @@ export default async function HowItWorksPage() {
         </div>
       </section>
 
+      {/* Editorial timeline layout — avoids equal-card 2x2 grid */}
       <section className='bg-stone py-16 sm:py-20'>
         <div className='mx-auto max-w-7xl px-5 sm:px-8'>
-          <div className='grid grid-cols-1 gap-6 md:grid-cols-2'>
+          <div className='divide-y divide-hairline border-y border-hairline bg-white'>
             {steps.map((step, idx) => (
-              <SkylineRise key={step.number} delay={idx * 0.06}>
-                <article className='clip-gable-top flex h-full flex-col justify-between bg-white px-7 pt-14 pb-8'>
-                  <div>
-                    <div className='flex items-center justify-between'>
-                      <span className='font-heading text-sm font-bold tracking-[0.06em] text-teal tabular-nums'>
-                        {step.number}
-                      </span>
+              <SkylineRise key={step.number} delay={idx * 0.05}>
+                <article className='grid grid-cols-1 gap-6 px-6 py-8 sm:px-10 sm:py-10 lg:grid-cols-12 lg:items-start lg:gap-10'>
+                  <div className='flex items-center justify-between lg:col-span-4 lg:flex-col lg:items-start lg:gap-4'>
+                    <div className='flex items-center gap-4'>
+                      <span className='font-heading text-2xl font-bold text-teal tabular-nums'>{step.number}</span>
                       <span className='text-teal'>
                         <ProcessGableGlyph index={idx} />
                       </span>
                     </div>
-                    <h2 className='mt-4 font-heading text-2xl font-bold text-ink'>{step.title}</h2>
-                    <p className='mt-3 text-base leading-relaxed text-ink-muted'>{step.body}</p>
+                    <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{step.timing}</p>
                   </div>
-                  <p className='mt-6 border-t border-hairline pt-3 text-xs font-semibold tracking-[0.06em] text-teal uppercase'>
-                    {step.timing}
-                  </p>
+
+                  <div className='lg:col-span-8'>
+                    <h2 className='font-heading text-2xl font-bold text-ink'>{step.title}</h2>
+                    <p className='mt-3 max-w-2xl text-base leading-relaxed text-ink-muted'>{step.body}</p>
+                  </div>
                 </article>
               </SkylineRise>
             ))}

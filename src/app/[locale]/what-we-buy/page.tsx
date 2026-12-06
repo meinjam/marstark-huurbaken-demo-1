@@ -34,6 +34,7 @@ export default async function WhatWeBuyPage() {
   const t = await getTranslations('WhatWeBuy');
   const cards = t.raw('criteriaCards') as CriteriaCard[];
   const checklist = t.raw('checklist') as ChecklistRow[];
+  const [leadCriterion, ...otherCriteria] = cards;
 
   return (
     <>
@@ -41,8 +42,7 @@ export default async function WhatWeBuyPage() {
         <div className='mx-auto max-w-7xl px-5 sm:px-8'>
           <div className='grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14'>
             <div className='lg:col-span-7'>
-              <p className='text-xs font-semibold tracking-[0.06em] text-teal uppercase'>{t('eyebrow')}</p>
-              <h1 className='mt-3 font-heading text-[clamp(2.25rem,4vw,3.75rem)] font-bold text-ink'>{t('title')}</h1>
+              <h1 className='font-heading text-[clamp(2.25rem,4vw,3.75rem)] font-bold text-ink'>{t('title')}</h1>
               <p className='mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted'>{t('subtitle')}</p>
             </div>
             <div className='lg:col-span-5'>
@@ -62,17 +62,32 @@ export default async function WhatWeBuyPage() {
         </div>
       </section>
 
+      {/* Asymmetric monolith + stacked specification layout (no 3-up uniform grid) */}
       <section className='bg-stone py-16 sm:py-20'>
         <div className='mx-auto max-w-7xl px-5 sm:px-8'>
-          <div className='grid grid-cols-1 gap-6 md:grid-cols-3'>
-            {cards.map((card, idx) => (
-              <FadeUp key={card.title} delay={idx * 0.06}>
-                <article className='clip-gable-top h-full bg-white px-7 pt-14 pb-8'>
-                  <h2 className='font-heading text-xl font-bold text-ink'>{card.title}</h2>
-                  <p className='mt-3 text-base leading-relaxed text-ink-muted'>{card.body}</p>
+          <div className='grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch'>
+            {leadCriterion && (
+              <FadeUp className='lg:col-span-5'>
+                <article className='clip-gable-top flex h-full flex-col justify-between bg-teal px-7 pt-16 pb-9 text-white sm:px-9'>
+                  <div>
+                    <span aria-hidden='true' className='block h-3 w-3 rounded-full bg-amber' />
+                    <h2 className='mt-5 font-heading text-2xl font-bold text-white'>{leadCriterion.title}</h2>
+                    <p className='mt-4 text-base leading-relaxed text-white/85'>{leadCriterion.body}</p>
+                  </div>
                 </article>
               </FadeUp>
-            ))}
+            )}
+
+            <div className='divide-y divide-hairline border-y border-hairline bg-white lg:col-span-7'>
+              {otherCriteria.map((item, idx) => (
+                <FadeUp key={item.title} delay={(idx + 1) * 0.06}>
+                  <article className='px-7 py-8 sm:px-9'>
+                    <h2 className='font-heading text-xl font-bold text-ink'>{item.title}</h2>
+                    <p className='mt-3 text-base leading-relaxed text-ink-muted'>{item.body}</p>
+                  </article>
+                </FadeUp>
+              ))}
+            </div>
           </div>
         </div>
       </section>
