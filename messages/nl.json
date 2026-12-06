@@ -1,0 +1,463 @@
+{
+  "Metadata": {
+    "siteTitle": "Huurbaken — Directe verkoop van verhuurde woningen en panden",
+    "siteDescription": "Huurbaken koopt verhuurde woningen en woongebouwen rechtstreeks van eigenaren. Zonder makelaar, met behoud van bestaande huurcontracten. Demowebsite.",
+    "homeTitle": "Verkoop uw verhuurde pand zonder omwegen",
+    "howTitle": "Hoe het werkt — Van eerste bericht tot notariële overdracht",
+    "buyTitle": "Wat wij kopen — Woningen, meergezinspanden en portefeuilles",
+    "aboutTitle": "Over Huurbaken — Ons verhaal en uitgangspunten",
+    "faqTitle": "Veelgestelde vragen — Huurbaken",
+    "contactTitle": "Waardering aanvragen — Laat uw gegevens achter",
+    "privacyTitle": "Privacyverklaring (demo) — Huurbaken",
+    "imprintTitle": "Impressum & bedrijfsgegevens (demo) — Huurbaken"
+  },
+  "Nav": {
+    "skipToContent": "Ga naar hoofdinhoud",
+    "howItWorks": "Hoe het werkt",
+    "whatWeBuy": "Wat wij kopen",
+    "about": "Over ons",
+    "faq": "Veelgestelde vragen",
+    "contact": "Contact",
+    "cta": "Waardering aanvragen",
+    "menuOpen": "Menu openen",
+    "menuClose": "Menu sluiten",
+    "languageLabel": "Taal kiezen"
+  },
+  "Home": {
+    "heroEyebrow": "Directe aankoop van verhuurd vastgoed",
+    "heroTitle": "Verkoop uw verhuurde pand. Wij regelen de rest.",
+    "heroSubtitle": "Huurbaken koopt verhuurde woningen en woongebouwen rechtstreeks van eigenaren in Duitsland. Zonder bezichtigingen in de open markt en met behoud van alle huurders.",
+    "heroPrimaryCta": "Vraag een waardering aan",
+    "heroSecondaryCta": "Bekijk hoe het werkt",
+    "heroPhotoAlt": "Bakstenen woonhuizen in warm namiddaglicht",
+    "teaserHeading": "Direct een eerste indicatie",
+    "teaserPostcodeLabel": "Postcode van het pand",
+    "teaserPostcodePlaceholder": "bijv. 40213 of 1011 AB",
+    "teaserEmailLabel": "Uw e-mailadres",
+    "teaserEmailPlaceholder": "naam@voorbeeld.nl",
+    "teaserButton": "Verder met uw aanvraag",
+    "teaserNote": "Demomodus: reactie binnen één werkdag (indicatieve testwaarde).",
+    "trustLabel": "Kernfeiten (test- en demogegevens)",
+    "trustItems": [
+      { "value": "0%", "label": "Makelaarskosten of verborgen courtage (demo)" },
+      { "value": "1 werkdag", "label": "Eerste telefonische reactie na uw aanvraag (demo)" },
+      { "value": "100%", "label": "Bestaande huurcontracten blijven ongewijzigd" },
+      { "value": "14 dagen", "label": "Vrijblijvend schriftelijk bod na ontvangst stukken (demo)" }
+    ],
+    "processEyebrow": "Werkwijze in vier stappen",
+    "processTitle": "Van eerste gegevens tot overdracht bij de notaris",
+    "processSubtitle": "Een vast aanspreekpunt en heldere afspraken op voorhand. Elke stap is gericht op zekerheid voor u en rust voor uw huurders.",
+    "processSteps": [
+      {
+        "step": "01",
+        "title": "Gegevens delen",
+        "duration": "Circa 3 minuten",
+        "description": "U vult het adres, type pand en uw contactgegevens in. Grote documentmappen zijn in deze fase niet nodig."
+      },
+      {
+        "step": "02",
+        "title": "Waardering",
+        "duration": "2 tot 4 werkdagen (demo)",
+        "description": "Wij bekijken de huurstroom, het onderhoudsniveau en de lokale markt en nemen contact op voor een kort gesprek."
+      },
+      {
+        "step": "03",
+        "title": "Concreet bod",
+        "duration": "Binnen 14 dagen (demo)",
+        "description": "U ontvangt een schriftelijk bod zonder financieringsvoorbehoud dat de overdracht onnodig vertraagt."
+      },
+      {
+        "step": "04",
+        "title": "Overdracht",
+        "duration": "Datum in overleg",
+        "description": "De notaris stelt de akte op, de huurders ontvangen tijdig bericht en het afgesproken bedrag wordt uitgekeerd."
+      }
+    ],
+    "buyEyebrow": "Aankoopprofiel",
+    "buyTitle": "Welke verhuurde panden wij kopen",
+    "buySubtitle": "Wij kopen uitsluitend residentieel en gemengd vastgoed met lopende huurovereenkomsten. Leegstaande objecten nemen wij alleen over als onderdeel van een groter geheel.",
+    "buyTypes": [
+      {
+        "type": "Verhuurd appartement",
+        "detail": "Individuele appartementsrechten of kleine pakketten in stedelijke buurten.",
+        "units": "1 tot 4 eenheden"
+      },
+      {
+        "type": "Rijtjeshuis of twee-onder-een-kap",
+        "detail": "Verhuurde eengezinswoningen met langlopende huurcontracten.",
+        "units": "1 woning"
+      },
+      {
+        "type": "Meergezinspand",
+        "detail": "Volledige woongebouwen of portieken met meerdere huishoudens onder één dak.",
+        "units": "3 tot 40 eenheden"
+      },
+      {
+        "type": "Gemengd woon- en winkelpand",
+        "detail": "Woningen boven een kleinschalige winkel- of praktijkruimte op de begane grond.",
+        "units": "Minimaal 70% wonen"
+      }
+    ],
+    "buyNotTitle": "Wat wij niet kopen",
+    "buyNotItems": [
+      "Vakantiewoningen, recreatieparken of tijdelijke short-stay objecten",
+      "Onbebouwde bouwgrond of sloopprojecten zonder bestaande huurders",
+      "Panden met lopende eigendomsgeschillen waarover geen overeenstemming is"
+    ],
+    "buyLink": "Bekijk alle criteria",
+    "tenantsEyebrow": "Zekerheid voor bewoners",
+    "tenantsTitle": "Uw huurders blijven gewoon wonen.",
+    "tenantsBody": "U hoeft niemand op te zeggen voor de verkoop. Huurbaken neemt alle bestaande huurovereenkomsten één op één over, met respect voor de bewoners en de geldende afspraken.",
+    "tenantsLink": "Lees hoe wij met huurders omgaan",
+    "comparisonEyebrow": "Eerlijke vergelijking",
+    "comparisonTitle": "Direct verkopen aan Huurbaken of via de open markt",
+    "comparisonSubtitle": "De open markt kan bij leegstand een hogere prijs opleveren, maar kost bij verhuurde panden vaak veel tijd en onrust. Een nuchter overzicht:",
+    "comparisonCols": {
+      "factor": "Onderdeel",
+      "huurbaken": "Direct aan Huurbaken",
+      "market": "Via reguliere makelaar"
+    },
+    "comparisonRows": [
+      {
+        "factor": "Doorlooptijd tot zekerheid",
+        "huurbaken": "Schriftelijk bod binnen circa 14 dagen (demo)",
+        "market": "Gemiddeld meerdere maanden tot definitieve koper"
+      },
+      {
+        "factor": "Privacy en bezichtigingen",
+        "huurbaken": "Geen openbare advertentie en één gerichte opname",
+        "market": "Online plaatsing en herhaalde rondleidingen bij huurders"
+      },
+      {
+        "factor": "Verkoopkosten",
+        "huurbaken": "Geen makelaarscourtage voor de verkoper",
+        "market": "Gebruikelijk makelaarsloon en marketingkosten"
+      },
+      {
+        "factor": "Zekerheid bij financiering",
+        "huurbaken": "Directe koop uit eigen middelen of vaste faciliteit (demo)",
+        "market": "Vaak afhankelijk van individuele hypotheekgoedkeuring"
+      }
+    ],
+    "faqEyebrow": "Veelgestelde vragen",
+    "faqTitle": "Duidelijke antwoorden vooraf",
+    "faqLink": "Alle vragen bekijken",
+    "finalCtaTitle": "Wilt u weten wat uw verhuurde pand waard is?",
+    "finalCtaBody": "Laat uw adres en contactgegevens achter. Wij bellen u binnen één werkdag terug voor een rustig en vrijblijvend eerste gesprek.",
+    "finalCtaButton": "Gegevens achterlaten"
+  },
+  "HowItWorks": {
+    "eyebrow": "Werkwijze",
+    "title": "Een helder proces zonder losse eindjes",
+    "subtitle": "Verhuurd vastgoed verkopen vraagt om zorgvuldige afstemming. Hieronder leest u precies wat er gebeurt vanaf het moment dat u uw gegevens achterlaat.",
+    "photoAlt": "Bakstenen meergezinspanden langs een rustige straat",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Eerste opgave via het formulier",
+        "timing": "Dag 1 (demo)",
+        "body": "U deelt het type object, het adres en uw contactvoorkeur. Uw aanvraag komt rechtstreeks bij een aankoopmanager terecht, niet bij een callcenter."
+      },
+      {
+        "number": "02",
+        "title": "Kennismaking en documentcheck",
+        "timing": "Dag 2 tot 4 (demo)",
+        "body": "Tijdens een kort telefoongesprek bespreken wij uw wensen, de huidige huuropbrengst en eventuele geplande werkzaamheden aan het gebouw."
+      },
+      {
+        "number": "03",
+        "title": "Gerichte opname en bod",
+        "timing": "Dag 5 tot 14 (demo)",
+        "body": "Na één discreet bezoek ter plaatse ontvangt u een uitgewerkt voorstel met duidelijke condities en een voorstel voor de overdrachtsdatum."
+      },
+      {
+        "number": "04",
+        "title": "Notaris en overdracht",
+        "timing": "In onderling overleg",
+        "body": "Na uw akkoord verzorgt een onafhankelijke notaris de koopakte. Huurbaken informeert de huurders na overdracht schriftelijk over het nieuwe aanspreekpunt."
+      }
+    ],
+    "docsTitle": "Welke stukken wij later opvragen",
+    "docsSubtitle": "Voor het invullen van het formulier hebt u deze documenten nog niet nodig. Pas als u verder wilt, helpen de volgende stukken bij een nauwkeurige waardering:",
+    "docsList": [
+      "Overzicht van de actuele kale huur en servicekosten (huurlijst)",
+      "Kopieën van de lopende huurovereenkomsten",
+      "Kadastraal uittreksel of splitsingsakte (indien van toepassing)",
+      "Recente energielabelgegevens en een kort overzicht van groot onderhoud"
+    ],
+    "ctaTitle": "Klaar voor een eerste indicatie?",
+    "ctaButton": "Vraag uw waardering aan"
+  },
+  "WhatWeBuy": {
+    "eyebrow": "Aankoopcriteria",
+    "title": "Waar Huurbaken naar kijkt",
+    "subtitle": "Wij kopen verhuurde woningen en woongebouwen voor de lange termijn. Dat betekent dat wij zorgvuldig kijken naar ligging, bouwkundige staat en huurstabiliteit.",
+    "photoAlt": "Stenen rijwoningen in een woonwijk",
+    "criteriaCards": [
+      {
+        "title": "Regio en ligging (demo-bereik)",
+        "body": "Binnen deze testopzet richt Huurbaken zich op verhuurde woningen in Duitse stedelijke regio's zoals Noordrijn-Westfalen, Berlijn, Hamburg en het Rijn-Maingebied."
+      },
+      {
+        "title": "Omvang en samenstelling",
+        "body": "Van een enkel verhuurd appartement tot een volledig wooncomplex met 40 woningen. Grotere portefeuilles bespreken wij graag in één totaalvoorstel."
+      },
+      {
+        "title": "Bouwkundige staat",
+        "body": "Zowel goed onderhouden panden als oudere gebouwen met achterstallig onderhoud komen in aanmerking. Wij verwerken noodzakelijke renovaties helder in ons bod."
+      }
+    ],
+    "checklistTitle": "Overzicht per vastgoedtype",
+    "checklist": [
+      { "label": "Appartementen in verhuurde staat", "status": "Ja" },
+      { "label": "Eengezins- en rijwoningen met huurder", "status": "Ja" },
+      { "label": "Meergezinspanden (3 tot 40 eenheden)", "status": "Ja" },
+      { "label": "Woongebouwen met winkel op de begane grond", "status": "Ja, mits >= 70% wonen" },
+      { "label": "Panden met achterstallig onderhoud", "status": "Ja, met transparante verrekening" },
+      { "label": "Volledig leegstaande recreatiewoningen", "status": "Nee" }
+    ],
+    "ctaTitle": "Twijfelt u of uw pand past?",
+    "ctaBody": "Stuur de basisgegevens in. Wij geven u binnen één werkdag een eerlijk antwoord.",
+    "ctaButton": "Pand aanmelden"
+  },
+  "About": {
+    "eyebrow": "Over Huurbaken",
+    "title": "Een vast baken voor verhuurders die rustig willen overdragen",
+    "storyP1": "De naam Huurbaken verbindt twee heldere begrippen: huur en baken. Net als een baken in de scheepvaart staat het merk voor richting, overzicht en betrouwbaarheid op een moment waarop een eigenaar een grote beslissing neemt.",
+    "storyP2": "Veel particuliere verhuurders belanden op een punt waarop beheer, verduurzaming of verdeling van een erfenis te veel tijd vragen. Een publieke verkoop via een makelaar brengt vaak onrust voor huurders en onzekere financieringsvoorbehouden met zich mee. Huurbaken biedt een rechtstreeks alternatief.",
+    "demoBanner": "Let op: Huurbaken is een fictief bedrijf dat is ontworpen als onderdeel van een praktijkopdracht. Alle namen, functies, adressen en cijfers op deze pagina zijn demonstratiegegevens.",
+    "valuesTitle": "Waar wij op sturen",
+    "values": [
+      {
+        "title": "Direct en zonder tussenlaag",
+        "body": "U spreekt vanaf het eerste moment met degene die de aankoop beoordeelt en tekent."
+      },
+      {
+        "title": "Respect voor bestaande huurders",
+        "body": "Een huis blijft iemands thuis. Wij verkopen niet door op basis van leegstandsdruk."
+      },
+      {
+        "title": "Rekenen met open kaarten",
+        "body": "Geen verrassingen vlak voor de notaris: onze waardering licht precies toe hoe het bod tot stand komt."
+      }
+    ],
+    "teamTitle": "Fictief directieteam (demogegevens)",
+    "teamMembers": [
+      {
+        "initials": "HV",
+        "name": "Hendrik Vermeer (demo)",
+        "role": "Directeur Aankoop",
+        "bio": "Verantwoordelijk voor portefeuillewaarderingen en rechtstreeks contact met eigenaren."
+      },
+      {
+        "initials": "AK",
+        "name": "Annelies Kramer (demo)",
+        "role": "Hoofd Huurdersbeheer",
+        "bio": "Begeleidt de overgang voor zittende huurders en technisch onderhoud na aankoop."
+      },
+      {
+        "initials": "LS",
+        "name": "Lukas Schmitz (demo)",
+        "role": "Juridische Zaken & Notariaat",
+        "bio": "Coördineert akten, kadastrale stukken en termijnen met lokale notariskantoren."
+      }
+    ],
+    "ctaTitle": "Wilt u kennismaken of een pand bespreken?",
+    "ctaButton": "Neem contact op"
+  },
+  "FaqPage": {
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Alles over de verkoop van uw verhuurde woning",
+    "subtitle": "Heldere antwoorden over huurders, prijsbepaling, kosten en planning. Mist u een vraag? Neem gerust contact op.",
+    "groups": [
+      {
+        "title": "Huurders en contracten",
+        "items": [
+          {
+            "q": "Moet ik mijn huurders opzeggen voordat ik verkoop?",
+            "a": "Nee. U verkoopt het pand juist in verhuurde staat. Alle lopende huurovereenkomsten gaan bij de overdracht automatisch over op Huurbaken met dezelfde voorwaarden."
+          },
+          {
+            "q": "Wat gebeurt er met de huurders na de overdracht?",
+            "a": "De huurders blijven gewoon in hun woning wonen. Na de notariële levering ontvangen zij een nette welkomstbrief met de nieuwe contactgegevens voor reparaties en vragen."
+          },
+          {
+            "q": "Krijgen huurders te maken met bezichtigingen?",
+            "a": "Wij plaatsen geen openbare advertentie. Er vindt hooguit één vooraf aangekondigde en korte bezichtiging plaats op een moment dat de bewoner schikt."
+          }
+        ]
+      },
+      {
+        "title": "Waardering, prijs en kosten",
+        "items": [
+          {
+            "q": "Hoe bepaalt Huurbaken de koopprijs?",
+            "a": "Wij kijken naar de huidige netto huuropbrengst, het marktconforme huurniveau in de wijk, de bouwkundige staat en te verwachten onderhouds- of verduurzamingskosten."
+          },
+          {
+            "q": "Zijn er kosten verbonden aan een waardering of verkoop?",
+            "a": "Nee. Een waarderingsaanvraag is geheel vrijblijvend en wij rekenen geen makelaarskosten of administratieve toeslagen aan u als verkoper."
+          },
+          {
+            "q": "Is een bod van Huurbaken definitief?",
+            "a": "Zodra wij alle basisstukken hebben gezien en het pand één keer hebben bekeken, doen wij een bindend voorstel zonder onnodige voorbehouden."
+          }
+        ]
+      },
+      {
+        "title": "Proces en planning",
+        "items": [
+          {
+            "q": "Hoe snel kan de overdracht plaatsvinden?",
+            "a": "De planning volgt uw wensen. In deze demoprocedure rekenen wij op circa 14 dagen tot een bod, waarna de notarisdatum in onderling overleg wordt geprikt."
+          },
+          {
+            "q": "Kan ik ook één enkel verhuurd appartement aanbieden?",
+            "a": "Ja. Zowel losse verhuurde appartementen en eengezinswoningen als complete meergezinspanden passen binnen onze aankoopcriteria."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Staat uw situatie erbij?",
+    "ctaButton": "Vraag een waardering aan"
+  },
+  "Contact": {
+    "eyebrow": "Contact & waardering",
+    "title": "Laat uw gegevens achter",
+    "subtitle": "Vul in drie korte stappen de basisgegevens van uw verhuurde pand in. U zit nergens aan vast.",
+    "photoAlt": "Messing sleutel in een geschilderde voordeur",
+    "demoDetailsTitle": "Fictieve kantoorgegevens (testgegevens)",
+    "demoAddress": "Königsallee 92a (demo), 40212 Düsseldorf, Duitsland",
+    "demoPhone": "+49 211 5550 1840 (demo)",
+    "demoEmail": "aankoop@huurbaken.example",
+    "demoHours": "Maandag t/m vrijdag, 08:30 – 18:00 (demo)",
+    "demoNote": "Deze contactgegevens en reactietijden zijn fictieve testgegevens voor dit project."
+  },
+  "LeadForm": {
+    "stepLabels": ["Uw pand", "Locatie", "Uw gegevens"],
+    "stepOf": "Stap {current} van {total}",
+    "propertyTypeLabel": "Wat voor type pand wilt u aanmelden?",
+    "propertyTypes": {
+      "apartment": "Appartement",
+      "house": "Woonhuis",
+      "multiUnit": "Meergezinspand",
+      "mixedUse": "Gemengd pand"
+    },
+    "unitsLabel": "Aantal wooneenheden",
+    "unitsPlaceholder": "bijv. 4",
+    "rentedLabel": "Is het pand momenteel verhuurd?",
+    "rentedOptions": {
+      "yes": "Ja, volledig verhuurd",
+      "partly": "Gedeeltelijk verhuurd",
+      "no": "Nee, momenteel leegstaand"
+    },
+    "streetLabel": "Straat en huisnummer",
+    "streetPlaceholder": "bijv. Bismarckstraße 42",
+    "postcodeLabel": "Postcode",
+    "postcodePlaceholder": "bijv. 40213 of 1011 AB",
+    "cityLabel": "Plaatsnaam",
+    "cityPlaceholder": "bijv. Düsseldorf",
+    "expectedValueLabel": "Richtprijs die u zelf in gedachten hebt (optioneel)",
+    "expectedValuePlaceholder": "bijv. € 450.000",
+    "nameLabel": "Uw volledige naam",
+    "namePlaceholder": "bijv. De heer J. van Dijk",
+    "emailLabel": "E-mailadres",
+    "emailPlaceholder": "naam@voorbeeld.nl",
+    "phoneLabel": "Telefoonnummer",
+    "phonePlaceholder": "bijv. +31 6 12345678 of +49 170 1234567",
+    "preferredTimeLabel": "Wanneer mogen wij u het beste bellen?",
+    "preferredTimes": {
+      "morning": "Ochtend (09:00 – 12:00)",
+      "afternoon": "Middag (12:00 – 17:00)",
+      "evening": "Begin van de avond (17:00 – 19:00)"
+    },
+    "messageLabel": "Aanvullende opmerking (optioneel)",
+    "messagePlaceholder": "Bijzonderheden over huurcontracten, onderhoud of gewenste planning...",
+    "consentPrefix": "Ik ga akkoord met de verwerking van mijn gegevens volgens de ",
+    "consentLink": "privacyverklaring",
+    "consentSuffix": " zodat Huurbaken contact met mij kan opnemen.",
+    "backButton": "Vorige stap",
+    "nextButton": "Volgende stap",
+    "submitButton": "Waardering aanvragen",
+    "submitting": "Bezig met verzenden...",
+    "errorSummary": "Controleer de gemarkeerde velden hieronder.",
+    "serverErrorTitle": "Verzenden is tijdelijk mislukt",
+    "serverErrorBody": "Probeer het nogmaals of stuur een bericht naar aankoop@huurbaken.example (demoadres).",
+    "retryButton": "Opnieuw proberen",
+    "successTitle": "Uw aanvraag is ontvangen",
+    "successReference": "Referentienummer",
+    "successModeDemo": "Demomodus actief: gegevens zijn gelogd zonder externe databasekoppeling.",
+    "successModeLive": "Opgeslagen in de beveiligde aanvraagtabel.",
+    "successNextHeading": "Wat er nu gebeurt",
+    "successNextSteps": [
+      "Een aankoopmanager bekijkt uw opgegeven adres en pandgegevens.",
+      "Wij bellen u binnen één werkdag op uw gekozen tijdstip (demobelicht).",
+      "U ontvangt een duidelijke toelichting zonder verplichtingen."
+    ],
+    "newRequestButton": "Nog een pand aanmelden",
+    "errors": {
+      "propertyType": "Kies een type pand.",
+      "units": "Vul een geldig aantal eenheden in (minimaal 1).",
+      "rented": "Geef aan of het pand verhuurd is.",
+      "street": "Vul straat en huisnummer in.",
+      "postcode": "Vul een geldige Nederlandse of Duitse postcode in (bijv. 1011 AB of 40213).",
+      "city": "Vul een plaatsnaam in.",
+      "name": "Vul uw naam in.",
+      "email": "Vul een geldig e-mailadres in.",
+      "phone": "Vul een geldig telefoonnummer in.",
+      "preferredTime": "Kies een voorkeurstijdstip.",
+      "consent": "Geef toestemming zodat wij contact met u kunnen opnemen."
+    }
+  },
+  "Privacy": {
+    "eyebrow": "Juridisch (demotekst)",
+    "title": "Privacyverklaring",
+    "intro": "Dit is een gestructureerde demonstratie-privacyverklaring voor het fictieve bedrijf Huurbaken. Alle genoemde adressen en verwerkingsverantwoordelijken zijn testgegevens.",
+    "sections": [
+      {
+        "heading": "1. Verwerkingsverantwoordelijke (fictief)",
+        "body": "Huurbaken GmbH (fictieve demo-entiteit), Königsallee 92a, 40212 Düsseldorf, Duitsland. E-mail: privacy@huurbaken.example."
+      },
+      {
+        "heading": "2. Welke gegevens wij verwerken",
+        "body": "Wanneer u het aanvraagformulier invult, verwerken wij uw naam, e-mailadres, telefoonnummer en de door u opgegeven objectgegevens (adres, type pand, aantal eenheden en huursituatie) uitsluitend om uw verzoek tot waardering te behandelen."
+      },
+      {
+        "heading": "3. Cookies en analyse",
+        "body": "Deze website plaatst geen tracking- of advertentiecookies en laadt geen externe trackers van derden."
+      },
+      {
+        "heading": "4. Uw rechten",
+        "body": "U hebt het recht op inzage, correctie en verwijdering van ingezonden testgegevens via privacy@huurbaken.example."
+      }
+    ]
+  },
+  "Imprint": {
+    "eyebrow": "Bedrijfsgegevens (demotekst)",
+    "title": "Impressum",
+    "intro": "Onderstaande vermelding dient als realistische structuur voor een Duitse vennootschap. Alle genoemde gegevens zijn volledig fictief.",
+    "rows": [
+      { "label": "Onderneming", "value": "Huurbaken GmbH (fictief testbedrijf)" },
+      { "label": "Vestigingsadres", "value": "Königsallee 92a, 40212 Düsseldorf, Duitsland (demo)" },
+      { "label": "Directie", "value": "Hendrik Vermeer, Annelies Kramer (fictieve namen)" },
+      { "label": "Contact", "value": "aankoop@huurbaken.example · +49 211 5550 1840 (demo)" },
+      { "label": "Handelsregister", "value": "HRB 000000 · Amtsgericht Düsseldorf (fictief testnummer)" },
+      { "label": "Btw-identificatienummer", "value": "DE000000000 (fictief testnummer)" }
+    ]
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Dit adres bestaat niet.",
+    "body": "De opgevraagde pagina is verplaatst of bestaat niet binnen Huurbaken. Keer terug naar de hoofdpagina of laat direct uw gegevens achter.",
+    "homeButton": "Naar de startpagina",
+    "contactButton": "Waardering aanvragen"
+  },
+  "Footer": {
+    "tagline": "Directe aankoop van verhuurde woningen en woongebouwen.",
+    "colPages": "Pagina's",
+    "colLegal": "Informatie",
+    "colContact": "Contact (demo)",
+    "demoDisclaimer": "Demowebsite: Huurbaken is een fictief bedrijf. Alle getallen, doorlooptijden, namen en adressen zijn testgegevens en vormen geen juridisch of financieel aanbod.",
+    "copyright": "© 2026 Huurbaken (fictief demo-project)."
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "Metadata": {
+    "siteTitle": "Huurbaken — Direct buyer of rented homes and residential buildings",
+    "siteDescription": "Huurbaken buys rented homes and residential buildings directly from owners. No broker fees, existing tenancies remain intact. Fictional demo site.",
+    "homeTitle": "Sell your rented property without market disruption",
+    "howTitle": "How it works — From first details to notary handover",
+    "buyTitle": "What we buy — Rented apartments, houses and buildings",
+    "aboutTitle": "About Huurbaken — Our story and principles",
+    "faqTitle": "Frequently asked questions — Huurbaken",
+    "contactTitle": "Request a valuation — Leave your details",
+    "privacyTitle": "Privacy notice (demo) — Huurbaken",
+    "imprintTitle": "Imprint & company details (demo) — Huurbaken"
+  },
+  "Nav": {
+    "skipToContent": "Skip to main content",
+    "howItWorks": "How it works",
+    "whatWeBuy": "What we buy",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Request valuation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "languageLabel": "Choose language"
+  },
+  "Home": {
+    "heroEyebrow": "Direct acquisition of rented property",
+    "heroTitle": "Sell your rented property. We handle the rest.",
+    "heroSubtitle": "Huurbaken buys rented homes and residential buildings directly from owners in Germany. No public listings, no broker fees, and every existing tenancy continues undisturbed.",
+    "heroPrimaryCta": "Request a free valuation",
+    "heroSecondaryCta": "See how it works",
+    "heroPhotoAlt": "Brick residential row houses in warm afternoon light",
+    "teaserHeading": "Start with your postcode",
+    "teaserPostcodeLabel": "Property postcode",
+    "teaserPostcodePlaceholder": "e.g. 40213 or 1011 AB",
+    "teaserEmailLabel": "Your email address",
+    "teaserEmailPlaceholder": "name@example.com",
+    "teaserButton": "Continue your request",
+    "teaserNote": "Demo mode: callback within one working day (test claim).",
+    "trustLabel": "Key facts (demo test data)",
+    "trustItems": [
+      { "value": "0%", "label": "Broker commission or hidden seller fees (demo)" },
+      { "value": "1 working day", "label": "Initial callback after submitting details (demo)" },
+      { "value": "100%", "label": "Existing leases continue without changes" },
+      { "value": "14 days", "label": "Written offer after reviewing basic documents (demo)" }
+    ],
+    "processEyebrow": "Four-step process",
+    "processTitle": "From first details to notary handover",
+    "processSubtitle": "One dedicated point of contact and clear terms upfront. Each stage is built around certainty for you and calm for your tenants.",
+    "processSteps": [
+      {
+        "step": "01",
+        "title": "Share details",
+        "duration": "About 3 minutes",
+        "description": "Enter the address, property type, and your contact preference. No document folders needed at this stage."
+      },
+      {
+        "step": "02",
+        "title": "Valuation",
+        "duration": "2 to 4 working days (demo)",
+        "description": "We review the current rent roll, building condition, and local market, then call you to discuss your goals."
+      },
+      {
+        "step": "03",
+        "title": "Written offer",
+        "duration": "Within 14 days (demo)",
+        "description": "You receive a clear written offer free from uncertain mortgage contingencies that delay closing."
+      },
+      {
+        "step": "04",
+        "title": "Handover",
+        "duration": "Date on your schedule",
+        "description": "An independent notary prepares the deed, tenants are notified smoothly, and funds are transferred on completion."
+      }
+    ],
+    "buyEyebrow": "Acquisition scope",
+    "buyTitle": "Rented properties we buy",
+    "buySubtitle": "We focus on residential and residential-led buildings with tenants in place. Vacant units are only considered as part of a wider building sale.",
+    "buyTypes": [
+      {
+        "type": "Rented apartment",
+        "detail": "Individual rented units or small apartment packages in urban neighborhoods.",
+        "units": "1 to 4 units"
+      },
+      {
+        "type": "Terraced or semi-detached house",
+        "detail": "Single-family homes occupied by long-term tenants.",
+        "units": "1 home"
+      },
+      {
+        "type": "Multi-unit residential building",
+        "detail": "Complete apartment blocks or stairwells with multiple households under one roof.",
+        "units": "3 to 40 units"
+      },
+      {
+        "type": "Mixed-use residential building",
+        "detail": "Apartments above a quiet ground-floor shop, studio, or practice.",
+        "units": "At least 70% residential"
+      }
+    ],
+    "buyNotTitle": "What we do not buy",
+    "buyNotItems": [
+      "Holiday cottages, leisure parks, or short-stay tourist units",
+      "Undeveloped land plots or demolition sites without standing tenancies",
+      "Properties subject to unresolved ownership disputes"
+    ],
+    "buyLink": "See all criteria",
+    "tenantsEyebrow": "Continuity for residents",
+    "tenantsTitle": "Your tenants stay right where they are.",
+    "tenantsBody": "You do not have to ask any tenant to leave before selling. Huurbaken assumes every existing lease as written, protecting residents and avoiding unnecessary upheaval.",
+    "tenantsLink": "Read how we work with tenants",
+    "comparisonEyebrow": "Honest comparison",
+    "comparisonTitle": "Selling directly to Huurbaken vs. the open market",
+    "comparisonSubtitle": "Listing publicly can achieve a higher price for vacant homes, but tenanted sales often drag on and unsettle residents. Here is the trade-off:",
+    "comparisonCols": {
+      "factor": "Aspect",
+      "huurbaken": "Direct to Huurbaken",
+      "market": "Traditional broker sale"
+    },
+    "comparisonRows": [
+      {
+        "factor": "Time to certainty",
+        "huurbaken": "Written offer within roughly 14 days (demo)",
+        "market": "Often several months before a committed buyer"
+      },
+      {
+        "factor": "Privacy and viewings",
+        "huurbaken": "No public listing and one scheduled inspection",
+        "market": "Online portals and repeated viewings through rented rooms"
+      },
+      {
+        "factor": "Selling fees",
+        "huurbaken": "Zero broker fees for the owner",
+        "market": "Standard agency commission and marketing charges"
+      },
+      {
+        "factor": "Financing certainty",
+        "huurbaken": "Direct purchase from own capital or committed facility (demo)",
+        "market": "Frequently dependent on individual buyer mortgage approval"
+      }
+    ],
+    "faqEyebrow": "Common questions",
+    "faqTitle": "Straight answers upfront",
+    "faqLink": "View all questions",
+    "finalCtaTitle": "Want to know what your rented property is worth?",
+    "finalCtaBody": "Leave your address and contact details. We call you back within one working day for a calm, no-obligation conversation.",
+    "finalCtaButton": "Leave your details"
+  },
+  "HowItWorks": {
+    "eyebrow": "How it works",
+    "title": "A straightforward process without loose ends",
+    "subtitle": "Selling a tenanted home or building takes clear coordination. Here is exactly what happens once you share your details.",
+    "photoAlt": "Brick multi-unit residential facade along a quiet street",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Initial submission",
+        "timing": "Day 1 (demo)",
+        "body": "You share the property type, address, and preferred callback window. Your note goes straight to an acquisitions manager."
+      },
+      {
+        "number": "02",
+        "title": "Introductory call & review",
+        "timing": "Days 2 to 4 (demo)",
+        "body": "During a brief call we discuss your timeline, current rental income, and any planned maintenance on the building."
+      },
+      {
+        "number": "03",
+        "title": "Single inspection & written offer",
+        "timing": "Days 5 to 14 (demo)",
+        "body": "After one discreet visit, you receive a transparent written offer with clear terms and a proposed completion window."
+      },
+      {
+        "number": "04",
+        "title": "Notary & handover",
+        "timing": "On your schedule",
+        "body": "An independent notary prepares the purchase deed. After completion, Huurbaken sends tenants a clear welcome notice with new contact details."
+      }
+    ],
+    "docsTitle": "Documents we may ask for later",
+    "docsSubtitle": "You do not need any paperwork to submit the form. Once we move toward a formal valuation, these documents help us prepare an accurate offer:",
+    "docsList": [
+      "Current rent roll showing net cold rent and service charges",
+      "Copies of existing lease agreements",
+      "Land registry extract or division deed (if applicable)",
+      "Energy certificate details and a short note on recent building maintenance"
+    ],
+    "ctaTitle": "Ready for an initial valuation?",
+    "ctaButton": "Request a valuation"
+  },
+  "WhatWeBuy": {
+    "eyebrow": "Acquisition criteria",
+    "title": "What Huurbaken looks for",
+    "subtitle": "We acquire rented homes and apartment buildings to hold long term. We look closely at neighborhood stability, structural condition, and lease clarity.",
+    "photoAlt": "Stone and masonry row houses on a residential street",
+    "criteriaCards": [
+      {
+        "title": "Regions (demo scope)",
+        "body": "Within this test setup, Huurbaken focuses on rented residential properties across German urban regions including North Rhine-Westphalia, Berlin, Hamburg, and Rhine-Main."
+      },
+      {
+        "title": "Scale and unit count",
+        "body": "From a single tenanted apartment to a 40-unit residential building. Larger mixed portfolios can be evaluated in a single combined offer."
+      },
+      {
+        "title": "Building condition",
+        "body": "Both well-kept buildings and older properties needing roof, facade, or heating upgrades are welcome. Necessary capex is priced transparently."
+      }
+    ],
+    "checklistTitle": "Overview by property type",
+    "checklist": [
+      { "label": "Rented condominium apartments", "status": "Yes" },
+      { "label": "Tenanted terraced or family houses", "status": "Yes" },
+      { "label": "Multi-unit apartment buildings (3 to 40 units)", "status": "Yes" },
+      { "label": "Residential buildings with ground-floor retail", "status": "Yes, >= 70% residential" },
+      { "label": "Properties with deferred maintenance", "status": "Yes, priced transparently" },
+      { "label": "Vacant holiday or short-stay units", "status": "No" }
+    ],
+    "ctaTitle": "Not sure if your property fits?",
+    "ctaBody": "Send the basic details and we will give you a straight answer within one working day.",
+    "ctaButton": "Submit your property"
+  },
+  "About": {
+    "eyebrow": "About Huurbaken",
+    "title": "A steady beacon for landlords ready to hand over calmly",
+    "storyP1": "The name Huurbaken combines two Dutch words: huur (rent) and baken (beacon). Like a coastal landmark, the company stands for clarity, direction, and steadiness when a property owner decides to sell.",
+    "storyP2": "Many private landlords reach a stage where ongoing management, energy upgrades, or dividing an inherited building becomes a burden. Putting a tenanted home on the open market often unsettles residents and drags out through uncertain financing. Huurbaken offers a direct path.",
+    "demoBanner": "Note: Huurbaken is a fictional company created for a build challenge. All names, roles, addresses, and figures on this page are demo test data.",
+    "valuesTitle": "How we operate",
+    "values": [
+      {
+        "title": "Direct, without intermediaries",
+        "body": "From the first phone call you speak directly with the person reviewing and signing the purchase."
+      },
+      {
+        "title": "Respect for sitting tenants",
+        "body": "A rented property is someone's home. We never build business cases on forcing tenants out."
+      },
+      {
+        "title": "Open calculation",
+        "body": "No late deductions before the notary appointment: our valuation shows clearly how the price is structured."
+      }
+    ],
+    "teamTitle": "Fictional leadership team (demo data)",
+    "teamMembers": [
+      {
+        "initials": "HV",
+        "name": "Hendrik Vermeer (demo)",
+        "role": "Head of Acquisitions",
+        "bio": "Oversees residential valuations and direct conversations with property owners."
+      },
+      {
+        "initials": "AK",
+        "name": "Annelies Kramer (demo)",
+        "role": "Head of Tenant Relations",
+        "bio": "Manages smooth tenant onboarding and ongoing building maintenance after handover."
+      },
+      {
+        "initials": "LS",
+        "name": "Lukas Schmitz (demo)",
+        "role": "Legal & Notary Coordination",
+        "bio": "Coordinates deeds, land registry extracts, and timelines with local notary offices."
+      }
+    ],
+    "ctaTitle": "Would you like to discuss a property?",
+    "ctaButton": "Get in touch"
+  },
+  "FaqPage": {
+    "eyebrow": "Frequently asked questions",
+    "title": "Everything about selling a rented property",
+    "subtitle": "Clear answers on tenants, pricing, fees, and timelines. If your question is not listed, reach out directly.",
+    "groups": [
+      {
+        "title": "Tenants and leases",
+        "items": [
+          {
+            "q": "Do I have to evict or give notice to my tenants before selling?",
+            "a": "No. We specifically buy properties in rented condition. All existing lease agreements transfer directly to Huurbaken on the exact same terms."
+          },
+          {
+            "q": "What happens to my tenants after handover?",
+            "a": "Tenants remain in their homes without disruption. After notary completion, they receive a clear welcome letter with new contact details for maintenance and rent inquiries."
+          },
+          {
+            "q": "Will tenants be disturbed by repeated viewings?",
+            "a": "We never list properties publicly. We schedule at most one brief inspection coordinated respectfully around the resident's availability."
+          }
+        ]
+      },
+      {
+        "title": "Valuation, price and costs",
+        "items": [
+          {
+            "q": "How is the price determined?",
+            "a": "We evaluate current net rental income, local market rent levels, building condition, and upcoming capital repairs or energy upgrades."
+          },
+          {
+            "q": "Are there any costs or broker fees for me?",
+            "a": "No. Requesting a valuation is free of charge, and Huurbaken charges zero seller commission or administrative fees."
+          },
+          {
+            "q": "Is the written offer binding?",
+            "a": "Once we have reviewed the key documents and completed one brief inspection, we issue a firm offer without uncertain financing conditions."
+          }
+        ]
+      },
+      {
+        "title": "Process and timeline",
+        "items": [
+          {
+            "q": "How quickly can handover take place?",
+            "a": "The completion date follows your preference. In this demo workflow we aim to present a written offer within roughly 14 days, then set a mutually convenient notary date."
+          },
+          {
+            "q": "Can I sell just one rented apartment?",
+            "a": "Yes. Individual rented apartments and single-family homes are just as welcome as multi-unit apartment buildings."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Ready to explore a direct sale?",
+    "ctaButton": "Request a valuation"
+  },
+  "Contact": {
+    "eyebrow": "Contact & valuation",
+    "title": "Leave your details",
+    "subtitle": "Share the essentials of your rented property in three brief steps. No obligation.",
+    "photoAlt": "Brass house key in a painted front door",
+    "demoDetailsTitle": "Fictional office details (test data)",
+    "demoAddress": "Königsallee 92a (demo), 40212 Düsseldorf, Germany",
+    "demoPhone": "+49 211 5550 1840 (demo)",
+    "demoEmail": "aankoop@huurbaken.example",
+    "demoHours": "Monday to Friday, 08:30 – 18:00 (demo)",
+    "demoNote": "All contact details and response-time claims shown here are fictional test data."
+  },
+  "LeadForm": {
+    "stepLabels": ["Your property", "Location", "You"],
+    "stepOf": "Step {current} of {total}",
+    "propertyTypeLabel": "What type of property are you selling?",
+    "propertyTypes": {
+      "apartment": "Apartment",
+      "house": "House",
+      "multiUnit": "Multi-unit building",
+      "mixedUse": "Mixed-use building"
+    },
+    "unitsLabel": "Number of residential units",
+    "unitsPlaceholder": "e.g. 4",
+    "rentedLabel": "Is the property currently rented?",
+    "rentedOptions": {
+      "yes": "Yes, fully rented",
+      "partly": "Partly rented",
+      "no": "No, currently vacant"
+    },
+    "streetLabel": "Street and house number",
+    "streetPlaceholder": "e.g. Bismarckstraße 42",
+    "postcodeLabel": "Postcode",
+    "postcodePlaceholder": "e.g. 40213 or 1011 AB",
+    "cityLabel": "City",
+    "cityPlaceholder": "e.g. Düsseldorf",
+    "expectedValueLabel": "Approximate value you have in mind (optional)",
+    "expectedValuePlaceholder": "e.g. € 450,000",
+    "nameLabel": "Your full name",
+    "namePlaceholder": "e.g. Jan van Dijk",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "name@example.com",
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "e.g. +49 170 1234567 or +31 6 12345678",
+    "preferredTimeLabel": "When is the best time to call you?",
+    "preferredTimes": {
+      "morning": "Morning (09:00 – 12:00)",
+      "afternoon": "Afternoon (12:00 – 17:00)",
+      "evening": "Early evening (17:00 – 19:00)"
+    },
+    "messageLabel": "Additional note (optional)",
+    "messagePlaceholder": "Any context on leases, maintenance, or your preferred timeline...",
+    "consentPrefix": "I agree to the processing of my details in accordance with the ",
+    "consentLink": "privacy notice",
+    "consentSuffix": " so Huurbaken can contact me.",
+    "backButton": "Previous step",
+    "nextButton": "Next step",
+    "submitButton": "Request valuation",
+    "submitting": "Sending details...",
+    "errorSummary": "Please check the highlighted fields below.",
+    "serverErrorTitle": "Could not send your request right now",
+    "serverErrorBody": "Please try again or write to aankoop@huurbaken.example (demo address).",
+    "retryButton": "Try again",
+    "successTitle": "Your request has been received",
+    "successReference": "Reference number",
+    "successModeDemo": "Demo mode active: submission logged locally without external database credentials.",
+    "successModeLive": "Saved securely to the leads database.",
+    "successNextHeading": "What happens next",
+    "successNextSteps": [
+      "An acquisitions manager reviews your property address and details.",
+      "We call you within one working day at your chosen time (demo claim).",
+      "You receive a clear assessment with zero obligation."
+    ],
+    "newRequestButton": "Submit another property",
+    "errors": {
+      "propertyType": "Please choose a property type.",
+      "units": "Enter a valid number of units (minimum 1).",
+      "rented": "Please select the current rental status.",
+      "street": "Please enter a street and house number.",
+      "postcode": "Enter a valid German or Dutch postcode (e.g. 40213 or 1011 AB).",
+      "city": "Please enter a city.",
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid phone number.",
+      "preferredTime": "Please select a preferred contact time.",
+      "consent": "Please agree so we may contact you."
+    }
+  },
+  "Privacy": {
+    "eyebrow": "Legal (demo copy)",
+    "title": "Privacy notice",
+    "intro": "This is a structured demonstration privacy notice for the fictional company Huurbaken. All controller names and addresses below are test data.",
+    "sections": [
+      {
+        "heading": "1. Data controller (fictional)",
+        "body": "Huurbaken GmbH (fictional demo entity), Königsallee 92a, 40212 Düsseldorf, Germany. Email: privacy@huurbaken.example."
+      },
+      {
+        "heading": "2. Data we process",
+        "body": "When you submit the valuation form, we process your name, email, phone number, and property details (address, type, unit count, rental status) solely to respond to your inquiry."
+      },
+      {
+        "heading": "3. Cookies and analytics",
+        "body": "This website sets no advertising or tracking cookies and loads no third-party tracking scripts."
+      },
+      {
+        "heading": "4. Your rights",
+        "body": "You may request access, correction, or deletion of submitted test data via privacy@huurbaken.example."
+      }
+    ]
+  },
+  "Imprint": {
+    "eyebrow": "Company details (demo copy)",
+    "title": "Imprint",
+    "intro": "The notice below illustrates a standard German corporate imprint structure. All company details listed are entirely fictional test data.",
+    "rows": [
+      { "label": "Company", "value": "Huurbaken GmbH (fictional test entity)" },
+      { "label": "Registered office", "value": "Königsallee 92a, 40212 Düsseldorf, Germany (demo)" },
+      { "label": "Managing directors", "value": "Hendrik Vermeer, Annelies Kramer (fictional names)" },
+      { "label": "Contact", "value": "aankoop@huurbaken.example · +49 211 5550 1840 (demo)" },
+      { "label": "Commercial register", "value": "HRB 000000 · Local Court Düsseldorf (fictional number)" },
+      { "label": "VAT ID", "value": "DE000000000 (fictional number)" }
+    ]
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "This address does not exist.",
+    "body": "The page you looked for is not available on Huurbaken. Return to the home page or leave your property details directly.",
+    "homeButton": "Back to home",
+    "contactButton": "Request valuation"
+  },
+  "Footer": {
+    "tagline": "Direct acquisition of rented homes and residential buildings.",
+    "colPages": "Pages",
+    "colLegal": "Legal",
+    "colContact": "Contact (demo)",
+    "demoDisclaimer": "Demo website: Huurbaken is a fictional company. All numbers, timelines, names, and addresses are test data and do not represent a real financial or legal offer.",
+    "copyright": "© 2026 Huurbaken (fictional demo project)."
+  }
+}

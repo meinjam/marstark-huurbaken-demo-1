@@ -2,26 +2,10 @@
   "brand": "Huurbaken",
   "tagline": "Direct acquisition of rented homes and buildings",
   "brief": "Huurbaken buys rented residential homes and multi-unit buildings directly from owners. The brand must inspire immediate trust, discretion, and architectural permanence so property owners confidently leave their contact details.",
-  "adjectives": [
-    "trustworthy",
-    "architectural",
-    "direct",
-    "clear"
-  ],
+  "adjectives": ["trustworthy", "architectural", "direct", "clear"],
   "criteria": "Distinct from generic house clip-art and corporate blue; immediately readable at 16 px favicon scale; reproduces cleanly in one colour; pairs high-trust authority with warm conversion clarity.",
-  "mockups": [
-    "website",
-    "favicon-tab",
-    "app-icon",
-    "business-card",
-    "signage",
-    "social"
-  ],
-  "nav": [
-    "How it works",
-    "What we buy",
-    "Request offer"
-  ],
+  "mockups": ["website", "favicon-tab", "app-icon", "business-card", "signage", "social"],
+  "nav": ["How it works", "What we buy", "Request offer"],
   "brand_color": "#133C3B",
   "greyscale": false,
   "final": true,
