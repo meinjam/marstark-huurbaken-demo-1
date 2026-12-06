@@ -2,7 +2,7 @@
 
 Bilingual (**Dutch `/nl` & English `/en`**) website for **Huurbaken** — a fictional German company that buys rented homes and residential buildings directly from their owners.
 
-- **Live HTTPS Link:** Deploy to Vercel (`https://<your-vercel-domain>.vercel.app`)
+- **Live HTTPS Link:** [https://marstark-huurbaken-demo-1.vercel.app](https://marstark-huurbaken-demo-1.vercel.app)
 - **Demo Data Notice:** Huurbaken is a fictional company created for a 24-hour build challenge. All company details, registration numbers, addresses, phone numbers, valuation timelines, and testimonials are test/demo data and are clearly labelled in the footer, Contact, About, Privacy, and Imprint pages.
 
 ---
@@ -106,7 +106,7 @@ npm run build
 
 1. Push this repository to GitHub/GitLab/Bitbucket.
 2. Import the repository in [Vercel](https://vercel.com/new) (Framework Preset: **Next.js**).
-3. Set `NEXT_PUBLIC_SITE_URL` to your deployed `https://<project>.vercel.app` URL (and optionally Supabase/Resend env vars).
+3. Set `NEXT_PUBLIC_SITE_URL` to `https://marstark-huurbaken-demo-1.vercel.app` (and optionally Supabase/Resend env vars).
 4. Click **Deploy**.
 
 ## Additional Documentation
