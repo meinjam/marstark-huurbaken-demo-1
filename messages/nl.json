@@ -21,7 +21,8 @@
     "cta": "Waardering aanvragen",
     "menuOpen": "Menu openen",
     "menuClose": "Menu sluiten",
-    "languageLabel": "Taal kiezen"
+    "languageLabel": "Taal kiezen",
+    "loadingLabel": "Huurbaken wordt geladen"
   },
   "Home": {
     "heroEyebrow": "Directe aankoop van verhuurd vastgoed",

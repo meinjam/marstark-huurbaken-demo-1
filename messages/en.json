@@ -21,7 +21,8 @@
     "cta": "Request valuation",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
-    "languageLabel": "Choose language"
+    "languageLabel": "Choose language",
+    "loadingLabel": "Loading Huurbaken"
   },
   "Home": {
     "heroEyebrow": "Direct acquisition of rented property",
