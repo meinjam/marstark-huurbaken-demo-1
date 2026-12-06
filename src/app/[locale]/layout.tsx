@@ -7,6 +7,7 @@ import { routing, type AppLocale } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/site-config';
 import { MotionProvider } from '@/components/common/motion-primitives';
 import { SiteHeader } from '@/components/layout/site-header';
+import { RouteScrollManager } from '@/components/layout/route-scroll-manager';
 import { SiteFooter } from '@/components/layout/site-footer';
 import { StickyMobileCta } from '@/components/layout/sticky-mobile-cta';
 import '../globals.css';
@@ -87,10 +88,11 @@ export default async function LocaleLayout({
   };
 
   return (
-    <html lang={locale} className={`${plusJakarta.variable} ${inter.variable} h-full`}>
+    <html lang={locale} data-scroll-behavior='smooth' className={`${plusJakarta.variable} ${inter.variable} h-full`}>
       <body className='flex min-h-full flex-col bg-white text-ink'>
         <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }} />
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <RouteScrollManager />
           <MotionProvider>
             <SiteHeader />
             <main id='main-content' className='flex-1'>

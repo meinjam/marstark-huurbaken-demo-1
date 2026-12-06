@@ -47,7 +47,7 @@
     background-color: var(--white);
     color: var(--ink);
     font-feature-settings: 'cv11' 1;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   ::selection {

@@ -6,6 +6,7 @@ import { useTranslations } from 'next-intl';
 import { useForm } from 'react-hook-form';
 import { useRouter } from '@/i18n/navigation';
 import { heroTeaserSchema, type HeroTeaserInput } from '@/lib/lead-schema';
+import { markPendingSmoothScroll } from '@/lib/route-scroll';
 
 export function HeroTeaser() {
   const t = useTranslations('Home');
@@ -29,7 +30,8 @@ export function HeroTeaser() {
     if (data.postcode) params.set('postcode', data.postcode);
     if (data.email) params.set('email', data.email);
     const query = params.toString();
-    router.push((query ? `/contact?${query}` : '/contact') as '/contact');
+    markPendingSmoothScroll();
+    router.push((query ? `/contact?${query}` : '/contact') as '/contact', { scroll: false });
   }
 
   return (
