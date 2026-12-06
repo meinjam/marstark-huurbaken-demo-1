@@ -7,7 +7,7 @@ import { routing, type AppLocale } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/site-config';
 import { MotionProvider } from '@/components/common/motion-primitives';
 import { SiteHeader } from '@/components/layout/site-header';
-import { InitialLoader } from '@/components/layout/initial-loader';
+// import { InitialLoader } from '@/components/layout/initial-loader';
 import { RouteScrollManager } from '@/components/layout/route-scroll-manager';
 import { SiteFooter } from '@/components/layout/site-footer';
 import { StickyMobileCta } from '@/components/layout/sticky-mobile-cta';
@@ -95,7 +95,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider locale={locale} messages={messages}>
           <RouteScrollManager />
           <MotionProvider>
-            <InitialLoader />
+            {/* <InitialLoader /> */}
             <SiteHeader />
             <main id='main-content' className='flex-1'>
               {children}
